@@ -1,0 +1,15 @@
+---
+title: "Machine Learning & AI"
+subtitle: "Statistical learning, predictive modeling, and language models"
+toc: false
+---
+
+My approach to machine learning combines statistical reasoning with hands-on model evaluation. I focus on understanding what models learn, measuring how well they generalize, and communicating results in a way that supports sound decisions.
+
+## Areas of focus
+
+- **Natural language processing:** language modeling, transformers, and zero-shot classification.
+- **Predictive modeling:** supervised learning, feature engineering, and out-of-sample validation.
+- **Model evaluation:** controlled comparisons, cross-entropy, ranking metrics, and reproducible statistical analysis.
+
+[Back to home](index.qmd)

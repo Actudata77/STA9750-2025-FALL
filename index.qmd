@@ -10,6 +10,10 @@ Before graduate school, I worked as an **Underwriter at Fora Financial**, where 
 
 **Interests:** Statistical Modeling, Risk Analysis, Predictive Modeling, Data Visualization
 
+## Machine Learning & AI
+
+Explore my [Machine Learning & AI portfolio](machine-learning-ai.qmd), focused on predictive modeling, natural language processing, and statistically grounded model evaluation.
+
 ## Connect with me
 
 LinkedIn: [Hyacinthe Sarr](https://www.linkedin.com/in/hsarr2802/)

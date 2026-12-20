@@ -27,6 +27,8 @@ website:
         text: "Project #3"
       - href: mp04.qmd
         text: "Project #4"
+      - href: machine-learning-ai.qmd
+        text: "Machine Learning & AI"
       - icon: github
         href: https://github.com/Actudata77/STA9750-2025-FALL
       - icon: linkedin
